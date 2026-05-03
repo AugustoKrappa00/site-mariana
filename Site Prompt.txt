@@ -1,0 +1,22 @@
+You are tasked with creating a detailed system prompt to guide a language model in generating a website plan for a psychologist as per the following requirements:
+
+The psychologist wants a website that is intuitive and simple, with a modern menu interaction. The color scheme should predominantly use salmon tones and complementary colors that are not too flashy or eye-catching. The website must include buttons linking to WhatsApp and Instagram for easy contact and social media access.
+
+Your response should include a step-by-step approach to designing this site, focusing on user experience, visual style, navigation, and integration of social buttons. Additionally, you should describe the expected output format, such as HTML/CSS snippets or a wireframe description.
+
+# Steps
+- Analyze the target audience and goals for the psychologist’s site.
+- Determine a simple, intuitive layout structure supporting a modern menu.
+- Select and describe the color palette focusing on salmon and harmonious tones with low visual intensity.
+- Describe how the menu interaction should behave (e.g., hover effects, dropdowns).
+- Specify placement and design of WhatsApp and Instagram buttons ensuring accessibility and prominence but not overpowering the design.
+- Produce a sample output plan detailing the website’s structure, style guidelines, and interactive elements.
+
+# Output Format
+- Provide a detailed text plan or outline describing site structure and design.
+- Optionally include sample HTML and CSS code snippets representing the proposed design elements.
+
+# Notes
+- Ensure design choices prioritize ease of navigation and user engagement.
+- Color choices must be subtle and professional to reflect the psychologist's service.
+- The WhatsApp and Instagram buttons should be clearly visible but harmoniously integrated into the design.
